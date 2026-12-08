@@ -1,4 +1,5 @@
 {
     "version": "2026.8(8369)",
-    "shouldUseFallbackUrl": 0
+    "shouldUseFallbackUrl": 0,
+    "shouldForceTabletWebFlow": 0
 }
