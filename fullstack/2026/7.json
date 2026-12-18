@@ -1,13 +1,18 @@
 {
 	"0": {
 		"text": [
-			"Channels Multi Archiving.",
-			"Grant Access inside Folder.",
-			"Sharekey Office: view only mode; watermark; ability to print.",
-			"Remember the size of an opened window for Desktop and Sharekey Office.",
-			"Ability to stop data export.",
-			"Security improvements.",
-			"Bugs: miscellaneous fixes and improvements."
+			"Sharekey Office (Major Feature): View Only mode with Watermark is now available for Office files (Word, Excel & Powerpoint).",
+			"Sharekey Office: enabled Filter in Excel files for Viewer role.",
+			"Message Reactions: display the list of Members who reacted to a message on hover.",
+			"Rights Management: enabled Grant Access feature in Drive and within Shared Folders.",
+			"Desktop App: added Search within visible (decrypted) text.",
+			"Desktop App: added Zoom to adjust the app scale.",
+			"Desktop App: remembers window sizes.",
+			"Big uploads (files & folders): improved performance & stability.",
+			"Channels: faster item opening, including in Shared Media.",
+			"Archiving: enabled multi-selection of Directs/Channels.",
+			"Vulnerability scanning with Frontier AI: comprehensive security audit completed and corresponding security fixes implemented.",
+			"Bugs: miscellaneous fixes & improvements."
 		]
 	}
 }
