@@ -89,5 +89,31 @@
                 "Bugs: miscellaneous fixes & improvements.\n"
             ]
         }
+    },
+    "9": {
+        "ios": {
+            "text": [
+                "Office files: permissions & watermarks now update in real time, even while the file is open.\n",
+                "iPhone Duo: improved layout & navigation across both displays.\n",
+                "Reactions: just long-press a message to see who reacted.\n",
+                "GIFs: enjoy now animated GIFs.\n",
+                "Direct & Channels: added a new badge when a message fails to send.\n",
+                "Rights Management: enabled the Grant Access feature in Drive & within Shared Folders.\n",
+                "Performance: faster chat loading & smoother scrolling.\n",
+                "Vulnerability scanning with 5 Frontier AI: completed security audit & applied fixes.\n",
+                "Bugs: miscellaneous fixes & improvements.\n"
+            ]
+        },
+        "android": {
+            "text": [
+                "Reactions: just long-press a message to see who reacted.\n",
+                "GIFs: enjoy now animated GIFs.\n",
+                "Calls: improved reliability when answering calls from the lock screen\n",
+                "Direct & Channels: added a new badge when a message fails to send.\n",
+                "Rights Management: enabled the Grant Access feature in Drive & within Shared Folders.\n",
+                "Vulnerability scanning with 5 Frontier AI: completed security audit & applied fixes.\n",
+                "Bugs: miscellaneous fixes & improvements.\n"
+            ]
+        }
     }
 }
